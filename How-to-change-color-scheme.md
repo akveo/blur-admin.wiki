@@ -33,6 +33,6 @@ $warning: #dfb81c !default;
 $danger: #e85656 !default;
 ```
 
-2) Change background images: `src/app/assets/img/blur-bg.jpg` and `src/app/assets/img/blur-bg-blurred.jpg`
+3) Replace background images: `src/app/assets/img/blur-bg.jpg` and `src/app/assets/img/blur-bg-blurred.jpg`
 
 4) build source files and run application: `gulp` and `gulp serve`
