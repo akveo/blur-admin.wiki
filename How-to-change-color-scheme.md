@@ -26,7 +26,6 @@ If you want to change template color scheme, you just need to do 4 simple steps:
 2) Change colors in css (`src/sass/theme/conf/_colorScheme.scss` file):
 
 ```
-$default: #ffffff !default;
 $primary: #209e91 !default;
 $info: #2dacd1 !default;
 $success: #90b900 !default;
