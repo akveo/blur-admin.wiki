@@ -37,6 +37,6 @@ $danger: #e85656 !default;
 
 4) build source files and run application: `gulp` and `gulp serve`
 
-There is an example of template with another color scheme:
+Below is an example of template with another color scheme:
 
 ![](http://i.imgur.com/iXJfX8V.jpg)
