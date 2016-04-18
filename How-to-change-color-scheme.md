@@ -39,4 +39,4 @@ $danger: #e85656 !default;
 
 There is an example of template with another color scheme:
 
-![](https://github.com/akveo/blur-admin/blob/color-scheme/blur%20admin%20example.jpg)
+![](http://i.imgur.com/iXJfX8V.jpg)
