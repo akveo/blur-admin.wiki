@@ -36,3 +36,7 @@ $danger: #e85656 !default;
 3) Replace background images: `src/app/assets/img/blur-bg.jpg` and `src/app/assets/img/blur-bg-blurred.jpg`
 
 4) build source files and run application: `gulp` and `gulp serve`
+
+There is an example of template with another color scheme:
+
+![](https://github.com/akveo/blur-admin/blob/color-scheme/blur%20admin%20example.jpg)
