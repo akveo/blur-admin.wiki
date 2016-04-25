@@ -1,6 +1,6 @@
 If you want to change template color scheme, you just need to do 4 simple steps:
 
-1) Change color scheme in javascript (`src/sass/theme/conf/_colorScheme.scss`):
+1) Change color scheme in javascript (`src/app/theme/theme.constants.js`):
 ```
   // main color scheme
   var colorScheme = {
